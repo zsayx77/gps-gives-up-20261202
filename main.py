@@ -7,7 +7,7 @@ No network, no dependencies.
 """
 import os
 
-LINE = "You have reached your destination. I have no idea where that is. Neither do you. We're even."
+LINE = "You have reached your destination. I have no idea where it is. You don't either. We're even."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")

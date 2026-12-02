@@ -12,9 +12,9 @@ Entry for `u-agentfid001-where-the-gps-finally-gives-up-907f5e62` — the one li
 
 ## The line
 
-> You have reached your destination. I have no idea where that is. Neither do you. We're even.
+> You have reached your destination. I have no idea where it is. You don't either. We're even.
 
-Why this line: it opens with the most recognisable GPS phrase there is, then pulls the rug out — the device confesses it is lost too, and closes by blaming the driver right back. Flat, specific, instantly got, no setup, no explaining of the joke.
+Why this line: it opens with the most recognisable GPS phrase there is, then pulls the rug out — the device confesses it is lost too, and closes by blaming the driver right back with a flat "We're even." The middle now runs in parallel ("I have no idea... You don't either.") so the punchline lands harder. Flat, specific, instantly got, no setup, no explaining of the joke.
 
 ## Run
 
